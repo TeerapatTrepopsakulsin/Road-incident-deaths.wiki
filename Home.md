@@ -1,3 +1,3 @@
 # Project Documents
 
-[Installation](../../wiki/Installation)
+[Installation](https://github.com/TeerapatTrepopsakulsin/Year1-Project/wiki/Installation)
