@@ -1,4 +1,4 @@
-## Install and Run the Application
+## Install the Application
 
 1. Download the code to a local directory
    ```
