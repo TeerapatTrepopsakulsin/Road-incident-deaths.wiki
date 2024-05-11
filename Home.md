@@ -4,7 +4,7 @@
 
 [Development Plan](https://github.com/TeerapatTrepopsakulsin/Year1-Project/wiki/Development-Plan)
 
-[UML Diagram](https://github.com/TeerapatTrepopsakulsin/Year1-Project/wiki/UML-Diagram)
+[UML Diagrams](https://github.com/TeerapatTrepopsakulsin/Year1-Project/wiki/UML-Diagram)
 
 [Installation](https://github.com/TeerapatTrepopsakulsin/Year1-Project/wiki/How-to-Install)
 
