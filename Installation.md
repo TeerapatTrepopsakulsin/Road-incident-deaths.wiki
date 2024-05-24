@@ -13,5 +13,23 @@
    ```
    pip install -r requirements.txt
    ```
+4. Activate the Virtual Environment
+   
+   MS Windows: 
+     ```
+     .\env\Scripts\activate
+     ```
+   Unix or MacOS:
+     ```
+     . env/bin/activate
+     ```
+5. Run the command
+   ```
+   python main.py
+   ```
+6. Deactivate the Virtual Environment
+   ```
+   deactivate
+   ```
 
 ### Python version 3.9.13
